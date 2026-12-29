@@ -8,7 +8,9 @@ This file contains all external sources, references, and tools used throughout t
 
 | Title | Link | Notes |
 |-------|------|-------|
-| Official EU AI Act Portal | [artificialintelligenceact.eu](https://artificialintelligenceact.eu/) | Interactive version with comments |
+| Regulation (EU) 2024/1689, consolidated text of 27 July 2026 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng) | Official source, use this one for quotations |
+| Regulation (EU) 2026/1744 (Digital Omnibus on AI) | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | Amends the AI Act, including application dates |
+| EU AI Act Explorer (unofficial) | [artificialintelligenceact.eu](https://artificialintelligenceact.eu/) | Interactive version with comments, not an official EU site |
 | Annex IV – Technical Documentation | [View Annex IV](https://artificialintelligenceact.eu/annex/4/) | Basis for disclosure elements |
 | Article 6 – Classification of AI Systems | [Article 6](https://artificialintelligenceact.eu/article/6/) | High-risk definitions |
 

@@ -1,10 +1,12 @@
 # Technical Disclosure Elements
 
+> Working version. The legal summaries are paraphrases and have not yet been checked against the official text. See [ARBEITSVERSION.md](../ARBEITSVERSION.md).
+
 ## DE-004 – System Purpose Declaration
 
 **Category:** Technical Documentation
 **Source Article:** Annex IV, Section 1
-**Legal Text:**
+**Legal Summary (paraphrase, not a quotation):**
 > A general description of the AI system including its intended purpose and the persons developing, deploying or using the system shall be provided.
 **Technical Translation:**
 Document system purpose, end-users, and stakeholder roles in a structured format.
@@ -22,7 +24,7 @@ Document system purpose, end-users, and stakeholder roles in a structured format
 
 **Category:** Risk Management
 **Source Article:** Article 9
-**Legal Text:**
+**Legal Summary (paraphrase, not a quotation):**
 > High-risk AI systems shall be developed and implemented on the basis of a risk management system.
 **Technical Translation:**
 Define a documented risk workflow, including detection triggers, mitigation strategies, and responsible roles.
@@ -40,7 +42,7 @@ Define a documented risk workflow, including detection triggers, mitigation stra
 
 **Category:** Human Oversight
 **Source Article:** Article 14
-**Legal Text:**
+**Legal Summary (paraphrase, not a quotation):**
 > High-risk AI systems shall be designed and developed in such a way that natural persons can effectively oversee the AI system.
 **Technical Translation:**
 Maintain structured audit logs of human interventions during AI system operation, capturing timestamp, context, and user identity.
