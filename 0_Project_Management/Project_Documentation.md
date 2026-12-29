@@ -52,9 +52,9 @@ Translate regulatory requirements of the EU AI Act into **technical**, **framewo
 
 ### 5. **Created First Disclosure Elements**
 - 3 fully defined disclosure elements:
-  - DE-001: System Purpose Declaration
-  - DE-002: Risk Control Process Overview
-  - DE-003: Human Oversight Log
+  - DE-004: System Purpose Declaration
+  - DE-005: Risk Control Process Overview
+  - DE-006: Human Oversight Intervention Log
 - Formats exported in `.json` and `.md`
 
 ### 6. **Created Reference File**

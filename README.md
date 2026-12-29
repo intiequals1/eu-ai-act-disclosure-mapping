@@ -2,6 +2,8 @@
 
 This repository provides a technical, framework-agnostic mapping of the **EU Artificial Intelligence Act** into disclosure elements that can be understood and applied by both developers and regulators.
 
+> **Status:** working version, not legal advice and not a certification. Open points and next steps (German): [ARBEITSVERSION.md](ARBEITSVERSION.md)
+
 ## Objective
 
 To translate the legal obligations of the EU AI Act into:
