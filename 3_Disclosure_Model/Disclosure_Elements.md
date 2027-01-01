@@ -10,3 +10,4 @@ This document lists all disclosure elements derived from the EU AI Act, categori
 | DE-004     | System Purpose Declaration        | Technical Documentation | Annex IV, Section 1 | High-risk AI     | Describe system purpose and stakeholder roles   |
 | DE-005     | Risk Control Process Overview     | Risk Management    | Article 9                | High-risk AI     | Document risk triggers, mitigations, and roles  |
 | DE-006     | Human Oversight Intervention Log  | Human Oversight    | Article 14               | High-risk AI     | Log of human interventions during system use    |
+| DE-007     | AI Transparency and Labelling Record | Transparency    | Article 50               | AI systems and uses covered by Art. 50, independent of the high-risk class | Record which transparency duty applies and how it is met |

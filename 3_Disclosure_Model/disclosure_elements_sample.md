@@ -53,3 +53,36 @@ Maintain structured audit logs of human interventions during AI system operation
 **Crosswalk Tags:** ISO 42001.7.4.2, OECD.AI.2.2
 
 ---
+
+## DE-007 – AI Transparency and Labelling Record
+
+> Draft. The legal summaries are paraphrases and have not yet been checked against the official text. Not legal advice.
+
+**Category:** Transparency
+**Source Article:** Article 50
+**Legal Summary (paraphrase, not a quotation):**
+> People shall be told when they interact with an AI system, when content is artificially generated or manipulated in the cases covered, and when emotion recognition or biometric categorisation is used on them. Synthetic output shall be marked in a machine-readable format.
+
+**Technical Translation:**
+For each AI system or published content item, record which paragraph applies, who is responsible, how the notice or marking is implemented, where it appears, and why an exception is used, if any.
+**Disclosure Format:** `ai_transparency_record.md`, template: [AI_Transparency_Record_Template.md](../4_Templates_and_Tools/AI_Transparency_Record_Template.md)
+**Evidence Type:** Structured record with screenshot or file check
+**Mandatory:** Yes, where one of the paragraphs below applies
+**Risk Level Applicability:** Systems and uses covered by Art. 50, independent of the high-risk class
+**Reusability:** Generic
+**Review Frequency:** Each release and each new content type
+**Crosswalk Tags:** none yet
+
+| Paragraph | Who | What to show | Main exceptions (shortened) |
+|---|---|---|---|
+| 50(1) | Provider of a system that interacts directly with people | Notice that the person is dealing with an AI system | Obvious from the context; certain law enforcement uses |
+| 50(2) | Provider of a system that generates audio, image, video or text | Machine-readable marking, detectable as AI-generated or manipulated | Assistive function for standard editing; input not substantially altered; certain law enforcement uses |
+| 50(3) | Deployer of emotion recognition or biometric categorisation | Information to the people exposed to it | Certain law enforcement uses |
+| 50(4), deep fakes | Deployer | Disclosure that image, audio or video is artificially generated or manipulated | Reduced form for evidently artistic, creative, satirical or fictional works; certain law enforcement uses |
+| 50(4), text | Deployer who publishes text to inform the public on matters of public interest | Disclosure that the text is artificially generated or manipulated | Human review or editorial control, with a person or organisation holding editorial responsibility; certain law enforcement uses |
+
+Under 50(5), the information for people in paragraphs 1 to 4 has to be clear and distinguishable, given at the latest at the first interaction or exposure, and accessible.
+
+**Application dates (from secondary sources, to be checked):** 2 August 2026. For 50(2) and systems placed on the market before that date: 2 December 2026.
+
+---
