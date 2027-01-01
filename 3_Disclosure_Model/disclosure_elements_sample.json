@@ -53,5 +53,20 @@
             "OECD.AI.2.2"
         ],
         "description": "Log entries for real-time or retrospective interventions by human supervisors."
+    },
+    {
+        "element_id": "DE-007",
+        "name": "AI Transparency and Labelling Record",
+        "category": "Transparency",
+        "source_article": "Article 50",
+        "legal_summary": "People shall be told when they interact with an AI system, when content is artificially generated or manipulated in the cases covered, and when emotion recognition or biometric categorisation is used on them. Synthetic output shall be marked in a machine-readable format.",
+        "technical_translation": "For each AI system or published content item, record which paragraph applies, who is responsible, how the notice or marking is implemented, where it appears, and why an exception is used, if any.",
+        "disclosure_format": "ai_transparency_record.md",
+        "evidence_type": "Structured record with screenshot or file check",
+        "mandatory": true,
+        "risk_level_applicability": "Systems and uses covered by Art. 50, independent of the high-risk class",
+        "reusability": "Generic",
+        "review_frequency": "Each release and each new content type",
+        "crosswalk_tags": []
     }
 ]
